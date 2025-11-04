@@ -1,0 +1,32 @@
+/* Arquivo: css/dark-mode.css */
+
+/* Sobrescreve as variáveis do :root quando o <body> tiver a classe .dark-mode */
+.dark-mode {
+    /* Cores de Tema Escuro */
+    --color-primary: #66FFB5;        /* Verde Limão/Claro (Acessível no fundo escuro) */
+    --color-text: #f0f0f0;           
+    --color-background: #1e1e1e;     
+    --color-secondary-bg: #2b2b2b;   
+    --color-border: #4a4a4a;         
+
+    /* Ajuste na sombra */
+    --shadow-light: 0 4px 8px rgba(0, 0, 0, 0.4); 
+}
+
+/* Garante que elementos com fundo secundário fiquem corretos */
+.dark-mode #habilidades li {
+    background-color: var(--color-secondary-bg);
+}
+
+/* Botão de tema invertido */
+.dark-mode #theme-toggle {
+    background-color: var(--color-secondary-bg);
+    color: var(--color-text);
+    border-color: var(--color-border);
+}
+
+/* Hover e foco da navegação */
+.dark-mode nav li a:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}

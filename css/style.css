@@ -1,0 +1,285 @@
+/* --- 1. VARIÁVEIS CSS DE TEMA (LIGHT MODE - VERSÃO VIBRANTE) --- */
+
+:root {
+    --font-primary: 'Helvetica Neue', Arial, sans-serif; 
+    
+    /* Cores Primárias */
+    --color-primary: #00A86B;        /* Verde Esmeralda (CTAs, Destaques) */
+    --color-secondary: #FFC72C;      /* Amarelo Dourado (Elementos secundários) */
+
+    /* Cores de Base */
+    --color-text: #212121;           /* Texto escuro */
+    --color-background: #FFFFFF;     /* Fundo principal */
+    --color-secondary-bg: #F0FFF0;   /* Fundo secundário (menta claro) */
+    --color-border: #CCCCCC;         /* Bordas */
+    
+    /* Variáveis Estéticas */
+    --shadow-light: 0 6px 10px rgba(0, 0, 0, 0.1); 
+    --border-radius: 12px;
+}
+
+
+/* --- 2. RESET E ESTILOS GERAIS --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    transition: background-color 0.4s, color 0.4s; 
+    padding: 0;
+}
+
+/* --- 3. ESTRUTURA E LAYOUT --- */
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Layout do Header */
+header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background-color: var(--color-secondary-bg);
+    margin-bottom: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+}
+
+header h1 {
+    font-size: 3em;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+header p {
+    font-size: 1.2em;
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+/* Estilo das Seções */
+section {
+    padding: 30px;
+    margin-bottom: 30px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+}
+
+section h2 {
+    font-size: 2em;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-border);
+}
+
+/* Habilidades em Colunas */
+#habilidades ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 0;
+}
+
+#habilidades li {
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* --- 4. NAVEGAÇÃO E BOTÕES (ACESSÍVEIS) --- */
+
+/* Navegação Principal (Horizontal) */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+nav li a {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: background-color 0.3s;
+}
+
+nav li a:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+/* Foco Visível e Acessível (WCAG) */
+a:focus, button:focus, input:focus, textarea:focus {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+    border-color: var(--color-primary);
+}
+
+
+/* --- 5. FORMULÁRIO DE CONTATO (INDEX.HTML) --- */
+
+form input[type="text"], 
+form input[type="email"], 
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+form button[type="submit"] {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+form button[type="submit"]:hover {
+    background-color: #0056b3; /* Cor mais escura no hover (Placeholder, idealmente usar variável) */
+}
+
+
+/* --- 6. FOOTER --- */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: var(--color-secondary-bg);
+    margin-top: 40px;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.9em;
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* Links do Footer */
+footer a {
+    color: var(--color-primary);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: var(--color-text);
+}
+
+
+/* --- 7. BOTÃO DE TEMA --- */
+#theme-toggle-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+#theme-toggle {
+    background-color: var(--color-secondary-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    padding: 8px 15px;
+    font-size: 1em;
+    font-weight: 600;
+    line-height: 1.5;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: var(--color-border);
+}
+
+#theme-toggle:focus {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+
+/* --- 8. ESTILOS DE ACESSIBILIDADE E CADASTRO.HTML --- */
+
+/* Agrupamento de campos (Radio/Checkbox) */
+fieldset {
+    border: 1px solid var(--color-border);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: var(--border-radius);
+}
+
+/* Título do agrupamento de campos */
+legend {
+    font-weight: 700;
+    font-size: 1.1em;
+    padding: 0 10px;
+    color: var(--color-primary);
+}
+
+/* Alinhamento de Rádios/Checkboxes */
+fieldset > div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+fieldset input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Classe de Acessibilidade: Oculta visualmente, mas visível para leitores de tela */
+.sr-only { 
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+
+/* --- 9. ESTILO PARA IMAGENS (Responsividade) --- */
+
+#sobre img {
+    border-radius: var(--border-radius);
+    border: 3px solid var(--color-primary);
+    display: block;
+    margin: 25px auto;
+    max-width: 100%;
+    height: auto;
+    box-shadow: var(--shadow-light);
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACESSO CONECTA - Portfólio Acessível</title>
+    
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/dark-mode.css"> 
+    <link rel="stylesheet" href="css/high-contrast.css">
+</head>
+<body class="light-mode">
+    
+    <div id="theme-toggle-container">
+        <button id="theme-toggle" aria-label="Alternar modo de cor do site">
+            🌙 Ativar Modo Escuro
+        </button>
+    </div>
+
+    <header>
+        <h1 id="skip-to-content">ACESSO CONECTA</h1>
+        <p>Criação Front-end | Especialistas em WCAG 2.1</p>
+    </header>
+
+    <main>
+        <nav aria-label="Navegação Principal do Currículo">
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="cadastro.html">Cadastro/Newsletter</a></li> 
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+       <section id="sobre" tabindex="-1">
+            <h2>Sobre Nós</h2>
+            <img src="img/equipe.jpeg" alt="Foto da equipe ACESSO CONECTA trabalhando colaborativamente em projetos web acessíveis." width="300"> 
+            
+            <p>
+                A ACESSO CONECTA é especializada em desenvolvimento Front-end com foco total na **inclusão digital**.
+                Trabalhamos há 5 anos para criar experiências digitais de alto desempenho e acessíveis a todos os usuários,
+                seguindo rigorosamente as diretrizes da **WCAG 2.1 Nível AA**. Nossa missão é garantir que a sua presença
+                online seja utilizável por qualquer pessoa, independentemente de suas habilidades.
+            </p>
+        </section>
+
+        <section id="habilidades" tabindex="-1">
+            <h2>Habilidades Técnicas</h2>
+            <ul>
+                <li>HTML5 Semântico e Acessível</li>
+                <li>CSS3 (Flexbox, Grid, Variáveis)</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Versionamento Git/GitHub (GitFlow)</li>
+                <li>Testes de Contraste e Conformidade WCAG</li>
+            </ul>
+        </section>
+
+        <section id="contato" tabindex="-1">
+            <h2>Entre em Contato</h2>
+            <form>
+                <div>
+                    <label for="nome-contato">Nome:</label>
+                    <input type="text" id="nome-contato" name="nome" required aria-required="true"> 
+                </div>
+                <div>
+                    <label for="email-contato">Email:</label>
+                    <input type="email" id="email-contato" name="email" required aria-required="true">
+                </div>
+                <div>
+                    <label for="mensagem-contato">Mensagem:</label>
+                    <textarea id="mensagem-contato" name="mensagem" required aria-required="true"></textarea>
+                </div>
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ACESSO CONECTA. Construído com foco total em Acessibilidade e Design Responsivo.</p>
+        
+        <p>
+            <a href="#top" aria-label="Voltar para o topo da página">
+                Voltar ao topo
+            </a>
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
