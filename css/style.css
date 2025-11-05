@@ -283,3 +283,18 @@ fieldset input[type="radio"] {
     height: auto;
     box-shadow: var(--shadow-light);
 }
+/* --- WCAG 2.1: ACESSIBILIDADE --- */
+
+/* Garante que qualquer elemento focado (ao usar a tecla TAB) tenha um contorno visível */
+:focus {
+    /* Escolha uma cor forte e contrastante, como azul primário ou verde */
+    outline: 4px solid #007bff; 
+    outline-offset: 3px;
+    border-radius: 4px; /* Opcional: suaviza as bordas */
+}
+
+/* Garante contraste adequado para links e botões */
+a:hover, a:focus, button:hover, button:focus {
+    text-decoration: underline; /* Sempre sublinhe para acessibilidade */
+    opacity: 0.8; /* Pequena mudança visual ao interagir */
+}
